@@ -89,5 +89,12 @@
     "source": "https://scaniverse.com/scan/3imgl3yuvb7c3p57",
     "points": 6744,
     "kind": "SPZ（Gaussian Splatting）"
+  },
+  "14": {
+    "title": "ツルマル",
+    "time": "2026-12-02T19:10:25+09:00",
+    "source": "https://scaniverse.com/scan/mtg6x4sf5reqc3tz",
+    "points": 120000,
+    "kind": "Draco メッシュ（Scaniverse）"
   }
 }
