@@ -131,5 +131,12 @@
     "source": "https://scaniverse.com/scan/sommwk26czjwq3sv",
     "points": 107465,
     "kind": "SPZ（Gaussian Splatting）"
+  },
+  "20": {
+    "title": "MB1年 くまの人形 re",
+    "time": "2026-12-03T16:13:10+09:00",
+    "source": "https://scaniverse.com/scan/ienmmjs3mrkdqkxs",
+    "points": 120000,
+    "kind": "SPZ（Gaussian Splatting）"
   }
 }
