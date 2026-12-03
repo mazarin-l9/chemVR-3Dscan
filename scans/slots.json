@@ -124,5 +124,12 @@
     "source": "https://scaniverse.com/scan/ienmmjs3mrkdqkxs",
     "points": 120000,
     "kind": "SPZ（Gaussian Splatting）"
+  },
+  "19": {
+    "title": "まみちゃん",
+    "time": "2026-12-03T16:07:02+09:00",
+    "source": "https://scaniverse.com/scan/sommwk26czjwq3sv",
+    "points": 107465,
+    "kind": "SPZ（Gaussian Splatting）"
   }
 }
