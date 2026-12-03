@@ -103,5 +103,12 @@
     "source": "https://scaniverse.com/scan/mtg6x4sf5reqc3tz",
     "points": 120000,
     "kind": "Draco メッシュ（Scaniverse）"
+  },
+  "16": {
+    "title": "くまの人形",
+    "time": "2026-12-03T15:55:41+09:00",
+    "source": "https://scaniverse.com/scan/xtpgozzlgd363b6j",
+    "points": 112694,
+    "kind": "SPZ（Gaussian Splatting）"
   }
 }
