@@ -145,5 +145,12 @@
     "source": "https://scaniverse.com/scan/6xsbxebt7g27sbhy",
     "points": 48548,
     "kind": "SPZ（Gaussian Splatting）"
+  },
+  "22": {
+    "title": "Quest3",
+    "time": "2026-12-12T14:15:24+09:00",
+    "source": "https://scaniverse.com/scan/ab57fz42vby4ssbh",
+    "points": 120000,
+    "kind": "Draco メッシュ（Scaniverse）"
   }
 }
